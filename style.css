@@ -36,8 +36,7 @@ body {
   flex-direction: column;
   overflow-x: hidden;
 
-  /* The signature gradient: white sky, a blue band that dips in the
-     middle, then magenta melting into a deep red-pink at the bottom. */
+
   background-color: #ffffff;
   background-image:
     /* blue dip in the centre */
@@ -64,7 +63,6 @@ body {
     );
 }
 
-/* ---------- Utilities ---------- */
 
 .sr-only {
   position: absolute;
@@ -107,7 +105,7 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
   border-radius: 8px;
 }
 
-/* ---------- Header / Nav ---------- */
+
 
 .site-header {
   position: relative;
@@ -189,7 +187,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
 .has-menu:hover .chev,
 .has-menu:focus-within .chev { transform: rotate(180deg); }
 
-/* Dropdown menus (hover / keyboard focus, no JS) */
 .menu {
   list-style: none;
   margin: 0;
@@ -208,7 +205,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
   transition: opacity 0.18s ease, transform 0.18s var(--ease), visibility 0.18s;
 }
 
-/* invisible bridge so the menu doesn't close crossing the gap */
 .menu::before {
   content: "";
   position: absolute;
@@ -265,7 +261,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
 .btn-dark:hover { background: #000; }
 .btn-dark:active { transform: scale(0.97); }
 
-/* ---------- Hero ---------- */
 
 .hero {
   flex: 1;
@@ -275,7 +270,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
   justify-content: center;
   text-align: center;
   padding: 0 24px calc(var(--nav-h) + 40px);
-  /* sits just below optical centre, like the original */
   margin-top: 6vh;
 }
 
@@ -298,7 +292,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
   text-wrap: balance;
 }
 
-/* ---------- Prompt box ---------- */
 
 .prompt {
   width: min(100%, 640px);
@@ -380,7 +373,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
   stroke-linejoin: round;
 }
 
-/* Mode selector (details/summary = no JS) */
 .mode { position: relative; }
 
 .mode summary {
@@ -427,7 +419,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
 }
 .mode-menu a:hover { background: rgba(28, 28, 28, 0.06); }
 
-/* ---------- Cookie notice ---------- */
 
 .cookie {
   position: fixed;
@@ -480,11 +471,9 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
 }
 .cookie .cookie-manage:hover { text-decoration: underline; }
 
-/* Dismiss via the hidden checkbox */
 .cookie-state:checked ~ .cookie { display: none; }
 .cookie-state:focus-visible ~ .cookie .cookie-ok { outline: 2px solid var(--ink); outline-offset: 2px; }
 
-/* ---------- Entrance: one orchestrated moment ---------- */
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(14px); }
@@ -495,7 +484,6 @@ a, button, summary, label[role="button"] { -webkit-tap-highlight-color: transpar
 .hero-sub   { animation: rise 0.7s 0.08s var(--ease) both; }
 .prompt     { animation: rise 0.7s 0.16s var(--ease) both; }
 
-/* ---------- Responsive ---------- */
 
 @media (max-width: 960px) {
   .nav { grid-template-columns: 1fr auto; padding: 0 20px; }
